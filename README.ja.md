@@ -4,6 +4,13 @@
   <a href="README.md">English</a> · <strong>日本語</strong> · <a href="README.ko.md">한국어</a> · <a href="README.zh.md">简体中文</a> · <a href="https://tweet-cleaner.pages.dev/">公開サイト</a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/abshrimp/tweet-cleaner/blob/main/package.json"><img src="https://img.shields.io/github/package-json/v/abshrimp/tweet-cleaner" alt="Version"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/abshrimp/tweet-cleaner" alt="License"></a>
+  <a href="https://github.com/abshrimp/tweet-cleaner/actions/workflows/test.yml"><img src="https://github.com/abshrimp/tweet-cleaner/actions/workflows/test.yml/badge.svg?branch=main" alt="Test"></a>
+  <img src="https://img.shields.io/badge/Languages-4-0078D4" alt="Languages">
+</p>
+
 X（旧Twitter）の投稿を条件で絞り込み、選択した投稿の削除やリポスト解除をまとめて行える非公式のブラウザツールです。ブックマークレットを利用するため、アカウント連携やアカウント情報の入力は必要ありません。
 
 <p align="center">
