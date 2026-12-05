@@ -1,48 +1,61 @@
-# ツイ消しツール
+<h1 align="center">Tweet Cleaner</h1>
 
-[English](README.en.md) · [公開サイト](https://tweet-cleaner.pages.dev/)
+<p align="center">
+  <strong>English</strong> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh.md">简体中文</a> · <a href="https://tweet-cleaner.pages.dev/">Website</a>
+</p>
 
-X（旧Twitter）の投稿を条件で絞り込み、選択した投稿の削除やリポスト解除をまとめて行える非公式のブラウザツールです。ブックマークレットを利用するため、アカウント連携やアカウント情報の入力は必要ありません。
+<p align="center">
+  <a href="https://github.com/abshrimp/tweet-cleaner/blob/main/package.json"><img src="https://img.shields.io/github/package-json/v/abshrimp/tweet-cleaner" alt="Version"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/abshrimp/tweet-cleaner" alt="License"></a>
+  <a href="https://github.com/abshrimp/tweet-cleaner/actions/workflows/test.yml"><img src="https://github.com/abshrimp/tweet-cleaner/actions/workflows/test.yml/badge.svg?branch=main" alt="Test"></a>
+  <img src="https://img.shields.io/badge/Languages-4-0078D4" alt="Languages">
+</p>
 
-## 機能
+An unofficial browser tool for filtering, reviewing and bulk-deleting your own X (formerly Twitter) posts and undoing reposts. The primary interface is a bookmarklet; no account linking or password entry is required.
 
-- 投稿日時、本文、投稿種類、反応数、メディアなどによる絞り込み・除外
-- 投稿一覧、画像プレビュー、展開済みリンク、個別選択・一括選択
-- 公開アカウントでは FxTwitter を使った取得も選択可能
-- ブラウザ内の投稿データ保存と再絞り込み
-- X の API 定義を配信中の JavaScript から取得し、ビルド単位でキャッシュ
-- X APIの4段階の通信間隔、実行前の確認、FxTwitterのレート制限時の待機・再開
-- 日本語、英語、韓国語、中国語（簡体字）に対応
+<p align="center">
+  <img src="assets/img/screenshot.webp" alt="Tweet Cleaner screenshot" width="600">
+</p>
 
-## 使い方
+## Features
 
-1. [公開サイト](https://tweet-cleaner.pages.dev/) を開き、端末に合わせてブックマークレットを登録します。
-2. ブラウザで X にログインし、登録したブックマークを実行します。
-3. 利用前の確認を読み、投稿を取得します。
-4. 条件を設定して削除対象を選択し、最終確認後に削除します。
+- Filter and exclude posts by date, text, type, engagement, media and more
+- Review posts with image previews and expanded links; select individually or in bulk
+- Optional public timeline retrieval through FxTwitter
+- Local post storage and instant filtering of saved results
+- Discover API definitions from the currently loaded X JavaScript and cache them by build
+- Four request intervals, destructive-action confirmation and stop-on-error behavior
+- Japanese, English, Korean and Simplified Chinese interfaces
 
-配布ページのヘッダーとツールの「設定とデータ」から表示言語を変更できます。初期言語はブラウザの設定に従います。
+## Getting started
 
-## 注意事項
+1. Open the [website](https://tweet-cleaner.pages.dev/) and register the bookmarklet for your device.
+2. Sign in to X in your browser and run the saved bookmark.
+3. Review the disclaimer and fetch your posts.
+4. Set filters, select the posts to remove and confirm the deletion.
 
-X の公式サービスではありません。非公式 API の変更、取得範囲の制限、ブラウザの仕様などにより利用できなくなる場合があります。取得結果が全履歴を含む保証はありません。削除操作は取り消せません。利用制限を回避できる保証もありません。
+Change the interface language in the website header or in the tool's Settings & data menu. The initial language follows your browser preferences.
 
-FxTwitter で取得したリポストは、リポスト日時が不明な場合に元投稿の日時を使用します。FxTwitterでHTTP 429が発生した場合はRetry-Afterに従い、指定がなければ10秒から段階的に待機時間を延ばして取得を再開します。その他の通信エラーやX APIのレート制限時は停止し、自動再送しません。
+## Limitations
 
-認証情報は X 上でのみ扱います。公開投稿の取得を選んだ場合、公開ユーザー ID とユーザー名が配布サイトおよび FxTwitter に渡ります。詳細は [プライバシー](PRIVACY.md) を参照してください。
+This project is not affiliated with X. Changes to unofficial APIs, browser behavior or upstream retrieval limits may affect availability. Results may not include your entire history. Deletion cannot be undone, and the tool cannot guarantee that account restrictions will be avoided.
 
-## 開発
+For reposts fetched through FxTwitter, the original post's date is used when the repost date is unavailable. FxTwitter reads pause on HTTP 429 and resume after Retry-After, or exponential backoff starting at 10 seconds if unspecified. Other network errors and X API rate limits stop the operation without automatic retries.
 
-Node.js 22 以上が必要です。外部 npm パッケージは不要です。OGP・favicon などの画像は `assets/` に保存し、ビルドではローカルからコピーします。
+Authentication data remains on X. If public retrieval is selected, your public account ID and handle are sent to the distribution site and FxTwitter. See [Privacy](PRIVACY.en.md) for details.
+
+## Development
+
+Requires Node.js 22 or later. No external npm packages are needed to build. OGP images and icons are stored in `assets/` and copied locally at build time.
 
 ```sh
 npm test
 npm run build
 ```
 
-ビルド後の `bookmarklet/` が公開用ファイル、`extension/` が Chromium 系ブラウザ向けの拡張機能です。`src/` がソース、`scripts/` がビルド処理、`tests/` がテストです。
+The build produces the static website in `bookmarklet/` and a Chromium-compatible extension in `extension/`. Source files are in `src/`, build scripts in `scripts/` and tests in `tests/`.
 
-ブラウザテストは実際のアカウントに接続せず、模擬データで動作を確認します。
+Browser tests use mock data rather than a real X account.
 
 ```sh
 python -m pip install playwright==1.51.0
@@ -54,24 +67,24 @@ python tests/i18n_browser_test.py
 python tests/image_loader_browser_test.py
 ```
 
-## デプロイ
+## Deployment
 
-Cloudflare Pages の Git 連携で公開できます。ショートカットとコード格納画像の URL はビルド変数 `SHORTCUT_URL`、`PAYLOAD_IMAGE_URL` で指定できます。広告は `ADS_ENABLED=false` で無効にできます（既定は有効）。設定方法は [DEPLOYMENT.md](DEPLOYMENT.md) を参照してください。
+The site supports Cloudflare Pages Git integration. Set shortcut and source archive URLs with `SHORTCUT_URL` and `PAYLOAD_IMAGE_URL`. Disable ads with `ADS_ENABLED=false` (enabled by default). See [Deployment](DEPLOYMENT.en.md) for build settings.
 
-## 不具合報告
+## Reporting issues
 
-[GitHub Issues](https://github.com/abshrimp/tweet-cleaner/issues) に、ブラウザ名、再現手順、エラーメッセージを記載してください。Cookie、認証ヘッダー、非公開の投稿データは添付しないでください。
+Open a [GitHub issue](https://github.com/abshrimp/tweet-cleaner/issues) with your browser, steps to reproduce and error message. Do not attach cookies, authorization headers or private post data.
 
-### ソースの画像アーカイブ
+### Source image archive
 
-`npm run build` は、`artifacts/cleanup.png` を生成し、配信用の `cleanup.png` と `payload.json` も出力します。UTF-8ソースをgzip圧縮し、長さ・SHA-256付きのヘッダーとともに可逆RGB PNGへ格納します。復元はローカルで行えます。
+`npm run build` also generates `artifacts/cleanup.png` and publishes a copy as `cleanup.png` with a `payload.json` manifest. It stores gzip-compressed UTF-8 source in a lossless RGB PNG with a length header and SHA-256 integrity check. Restore locally with:
 
 ```sh
 node scripts/image-archive.mjs decode artifacts/cleanup.png recovered.js
 ```
 
-ブックマークレットは画像からソースを復元する短縮方式に統一しています。画像を復元し、登録時に固定した SHA-256 を確認してからクラシックスクリプトとして起動します。ページに適用可能なスクリプト用 nonce がない場合は起動できません。画像を変更する更新では再登録が必要です。X の CSP や CORS によって起動できない場合は拡張機能を使用してください。画像の再圧縮・リサイズは破損の原因になります。
+All bookmarklet registration methods use the compact image-based loader. It restores the source, verifies the SHA-256 pinned at registration, and launches as a classic script. A usable page script nonce is required. Re-register after payload updates. If X blocks loading via CSP or CORS, use the extension. Do not resize or re-encode the image.
 
-## ライセンス
+## License
 
-本プロジェクトのソースコードは [MIT License](LICENSE) のもとで公開されています。第三者の商標・素材に関する権利は各権利者に帰属します。
+The source code of this project is released under the [MIT License](LICENSE). Third-party trademarks and assets remain subject to their respective rights.
