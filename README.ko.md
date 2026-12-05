@@ -1,10 +1,12 @@
-# 트윗 삭제 도구
+<h1 align="center">트윗 삭제 도구</h1>
 
 [English](README.md) · [日本語](README.ja.md) · **한국어** · [简体中文](README.zh.md) · [웹사이트](https://tweet-cleaner.pages.dev/)
 
 X(구 Twitter)에서 자신의 게시물을 조건에 따라 필터링하고 검토한 뒤 일괄 삭제하거나 리포스트를 취소할 수 있는 비공식 브라우저 도구입니다. 북마클릿을 기본 방식으로 사용하며, 계정 연동이나 비밀번호 입력은 필요하지 않습니다.
 
-<img src="assets/img/screenshot.webp" alt="트윗 삭제 도구 스크린샷" width="600">
+<p align="center">
+  <img src="assets/img/screenshot.webp" alt="트윗 삭제 도구 스크린샷" width="600">
+</p>
 
 ## 기능
 
