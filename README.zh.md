@@ -4,7 +4,7 @@
 
 一款非官方浏览器工具，用于按条件筛选、查看并批量删除自己在 X（原 Twitter）上发布的帖子，以及取消转发。主要通过书签脚本（Bookmarklet）运行，无需关联账号或输入密码。
 
-![推文清理工具截图](assets/img/screenshot.webp)
+<img src="assets/img/screenshot.webp" alt="推文清理工具截图" width="600">
 
 ## 功能
 

@@ -4,7 +4,7 @@
 
 An unofficial browser tool for filtering, reviewing and bulk-deleting your own X (formerly Twitter) posts and undoing reposts. The primary interface is a bookmarklet; no account linking or password entry is required.
 
-![Tweet Cleaner screenshot](assets/img/screenshot.webp)
+<img src="assets/img/screenshot.webp" alt="Tweet Cleaner screenshot" width="600">
 
 ## Features
 
