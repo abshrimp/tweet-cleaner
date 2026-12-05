@@ -1,6 +1,8 @@
 <h1 align="center">Tweet Cleaner</h1>
 
-**English** · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh.md) · [Website](https://tweet-cleaner.pages.dev/)
+<p align="center">
+  <strong>English</strong> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh.md">简体中文</a> · <a href="https://tweet-cleaner.pages.dev/">Website</a>
+</p>
 
 An unofficial browser tool for filtering, reviewing and bulk-deleting your own X (formerly Twitter) posts and undoing reposts. The primary interface is a bookmarklet; no account linking or password entry is required.
 

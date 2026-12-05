@@ -1,6 +1,8 @@
 <h1 align="center">推文清理工具</h1>
 
-[English](README.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **简体中文** · [网站](https://tweet-cleaner.pages.dev/)
+<p align="center">
+  <a href="README.md">English</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <strong>简体中文</strong> · <a href="https://tweet-cleaner.pages.dev/">网站</a>
+</p>
 
 一款非官方浏览器工具，用于按条件筛选、查看并批量删除自己在 X（原 Twitter）上发布的帖子，以及取消转发。主要通过书签脚本（Bookmarklet）运行，无需关联账号或输入密码。
 

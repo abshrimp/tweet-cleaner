@@ -1,6 +1,8 @@
 <h1 align="center">ツイ消しツール</h1>
 
-[English](README.md) · **日本語** · [한국어](README.ko.md) · [简体中文](README.zh.md) · [公開サイト](https://tweet-cleaner.pages.dev/)
+<p align="center">
+  <a href="README.md">English</a> · <strong>日本語</strong> · <a href="README.ko.md">한국어</a> · <a href="README.zh.md">简体中文</a> · <a href="https://tweet-cleaner.pages.dev/">公開サイト</a>
+</p>
 
 X（旧Twitter）の投稿を条件で絞り込み、選択した投稿の削除やリポスト解除をまとめて行える非公式のブラウザツールです。ブックマークレットを利用するため、アカウント連携やアカウント情報の入力は必要ありません。
 
