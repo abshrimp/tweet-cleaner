@@ -1,0 +1,340 @@
+ツイ消しツール	Tweet Cleaner	트윗 삭제 도구	推文清理工具
+接続中…	Connecting…	연결 중…	正在连接…
+設定とデータ	Settings & data	설정 및 데이터	设置与数据
+ツールを閉じる	Close tool	도구 닫기	关闭工具
+閉じる	Close	닫기	关闭
+投稿を取得	Fetch posts	게시물 가져오기	获取帖子
+停止	Stop	중지	停止
+絞り込み・除外条件	Filters and exclusions	필터 및 제외 조건	筛选和排除条件
+絞り込み	Filter	필터	筛选
+除外	Exclude	제외	排除
+表示中の候補をすべて選択	Select all visible posts	표시된 게시물 모두 선택	选择所有可见帖子
+すべて選択	Select all	모두 선택	全选
+全選択	Select all	모두 선택	全选
+前のページ	Previous page	이전 페이지	上一页
+次のページ	Next page	다음 페이지	下一页
+送信間隔	Request interval	요청 간격	请求间隔
+最速 · 取得1秒 / 削除0.5秒	Fastest · fetch 1s / delete 0.5s	가장 빠르게 · 가져오기 1초 / 삭제 0.5초	最快 · 获取1秒 / 删除0.5秒
+普通 · 取得2秒 / 削除2秒	Normal · fetch 2s / delete 2s	보통 · 가져오기 2초 / 삭제 2초	普通 · 获取2秒 / 删除2秒
+ゆっくり · 取得5秒 / 削除3秒	Slow · fetch 5s / delete 3s	느리게 · 가져오기 5초 / 삭제 3초	慢速 · 获取5秒 / 删除3秒
+とてもゆっくり · 取得10秒 / 削除5秒	Very slow · fetch 10s / delete 5s	매우 느리게 · 가져오기 10초 / 삭제 5초	很慢 · 获取10秒 / 删除5秒
+ゆっくりなほどBOT検知される確率が下がります。	Slower settings reduce the chance of bot detection.	속도가 느릴수록 봇으로 감지될 확률이 낮아집니다.	速度越慢，被检测为机器人的概率越低。
+投稿データをこのブラウザに保存	Save post data in this browser	이 브라우저에 게시물 데이터 저장	在此浏览器中保存帖子数据
+保存データを消去	Clear saved data	저장 데이터 삭제	清除已保存的数据
+GitHub リポジトリを開く	Open GitHub repository	GitHub 저장소 열기	打开 GitHub 仓库
+利用前の確認	Before you start	사용 전 확인	使用前确认
+このツールは非公式ツールです。本ツールの利用により生じたいかなる損害についても、開発者は一切の責任を負いません。	This is an unofficial tool. The developer accepts no liability for any damage arising from its use.	이 도구는 비공식 도구입니다. 사용으로 발생하는 모든 손해에 대해 개발자는 일체 책임을 지지 않습니다.	本工具为非官方工具。开发者不对因使用本工具而造成的任何损失承担责任。
+利用しない	Decline	사용하지 않음	不使用
+了承した	I agree	동의합니다	我已知悉
+投稿の取得方法	Fetch method	가져오기 방법	获取方式
+FxTwitterで一括取得	Fetch with FxTwitter	FxTwitter로 일괄 가져오기	通过 FxTwitter 批量获取
+FxTwitterのサーバーを経由するため、BOT判定される確率が格段に下がります	Using FxTwitter servers greatly reduces the chance of bot detection	FxTwitter 서버를 경유하므로 봇으로 판단될 확률이 크게 낮아집니다	通过 FxTwitter 服务器可大幅降低被判定为机器人的概率
+Xから取得	Fetch from X	X에서 가져오기	从 X 获取
+X の非公式 API を使用して取得します。	Uses X's unofficial API.	X의 비공식 API를 사용합니다.	使用 X 的非官方 API 获取。
+キャンセル	Cancel	취소	取消
+レート制限に達しました	Rate limit reached	요청 한도에 도달했습니다	已达到请求频率限制
+削除の最終確認	Confirm deletion	삭제 최종 확인	最终删除确认
+選択した投稿を確認	Review selected posts	선택한 게시물 확인	查看已选帖子
+この操作は取り消せません。	This action cannot be undone.	이 작업은 취소할 수 없습니다.	此操作无法撤销。
+削除する	Delete	삭제하기	删除
+解除時刻は取得できませんでした。時間をおき、制限解除後に手動で再開してください。	Reset time unavailable. Wait and resume manually after the limit lifts.	해제 시간을 알 수 없습니다. 시간이 지난 후 제한이 풀리면 직접 재개하세요.	无法获取解除时间。请稍候，在限制解除后手动继续。
+取得済みの投稿は保持しました。保存が有効な場合、取得進捗も保存されます。	Fetched posts are retained. Progress is saved if storage is enabled.	가져온 게시물은 유지됩니다. 저장이 활성화된 경우 진행 상황도 저장됩니다.	已获取的帖子将保留。启用保存时，进度也会保存。
+本人確認を停止しました。	Account verification stopped.	계정 확인을 중지했습니다.	已停止账户验证。
+自動再試行・別APIへの切り替えは行いません。	No automatic retries or API switching.	자동 재시도 및 다른 API로 전환하지 않습니다.	不会自动重试或切换 API。
+通常・引用投稿のみ	Original and quote posts only	일반·인용 게시물만	仅原创和引用帖子
+返信のみ	Replies only	답글만	仅回复
+リポストのみ	Reposts only	리포스트만	仅转发
+通常・引用・返信	Originals, quotes and replies	일반·인용·답글	原创、引用和回复
+通常・引用・リポスト	Originals, quotes and reposts	일반·인용·리포스트	原创、引用和转发
+通常・引用投稿	Original and quote posts	일반·인용 게시물	原创和引用帖子
+返信	Reply	답글	回复
+リポスト	Repost	리포스트	转发
+以上	or more	이상	及以上
+以下	or less	이하	及以下
+ちょうど	Exactly	정확히	等于
+以外	Except	제외	不等于
+を含む	Contains	포함	包含
+完全一致	Exact match	완전 일치	完全匹配
+前方一致	Starts with	시작 문자열 일치	前缀匹配
+後方一致	Ends with	끝 문자열 일치	后缀匹配
+はい	Yes	예	是
+いいえ	No	아니요	否
+投稿の種類	Post type	게시물 유형	帖子类型
+投稿日時	Post date	게시 시간	发布时间
+以降	On or after	이후	不早于
+より前	Before	이전	早于
+本文	Text	본문	正文
+キーワードや本文	Keyword or text	키워드 또는 본문	关键词或正文
+画像・動画	Images & videos	이미지·동영상	图片和视频
+あり	Present	있음	有
+なし	None	없음	无
+いいね数	Likes	좋아요 수	点赞数
+リポスト数	Reposts	리포스트 수	转发数
+投稿ID・URL	Post ID or URL	게시물 ID·URL	帖子 ID 或 URL
+空白区切りで複数可	Separate multiple entries with spaces	여러 항목은 공백으로 구분	多个值用空格分隔
+固定投稿	Pinned post	고정 게시물	置顶帖子
+固定状態が不明な投稿も除外します。	Posts with unknown pin status are also excluded.	고정 상태를 알 수 없는 게시물도 제외합니다.	置顶状态未知的帖子也会被排除。
+返信数	Replies	답글 수	回复数
+引用数	Quotes	인용 수	引用数
+ブックマーク数	Bookmarks	북마크 수	收藏数
+表示回数	Views	조회 수	浏览量
+反応合計	Total engagements	총 반응 수	互动总数
+反応率 (%)	Engagement rate (%)	반응률 (%)	互动率 (%)
+文字数	Characters	글자 수	字符数
+行数	Lines	줄 수	行数
+経過日数	Days elapsed	경과 일수	经过天数
+月（1–12）	Month (1–12)	월 (1–12)	月份 (1–12)
+時刻（0–23）	Hour (0–23)	시간 (0–23)	小时 (0–23)
+添付数	Attachments	첨부 수	附件数
+画像枚数	Images	이미지 수	图片数
+動画本数	Videos	동영상 수	视频数
+GIF数	GIFs	GIF 수	GIF 数
+URL数	URLs	URL 수	URL 数
+ハッシュタグ数	Hashtags	해시태그 수	话题标签数
+メンション数	Mentions	멘션 수	提及数
+文字	chars	자	字符
+行	lines	줄	行
+日	days	일	天
+判定不能	Unknown	판정 불가	无法判断
+言語情報なし	No language information	언어 정보 없음	无语言信息
+投稿内の展開済みURLを比較します。	Matches expanded URLs in posts.	게시물의 확장된 URL을 비교합니다.	匹配帖子中展开后的 URL。
+ハッシュタグ	Hashtag	해시태그	话题标签
+例：旅行（#なし）	e.g. travel (without #)	예: 여행 (# 제외)	例如：旅行（不含 #）
+先頭の # は不要です。	Omit the leading #.	앞의 #은 생략하세요.	无需输入开头的 #。
+メンション	Mention	멘션	提及
+例：username（@なし）	e.g. username (without @)	예: username (@ 제외)	例如：username（不含 @）
+先頭の @ は不要です。	Omit the leading @.	앞의 @는 생략하세요.	无需输入开头的 @。
+元投稿者	Original author	원 게시자	原作者
+元投稿者は、リポストの場合は元の投稿者、それ以外は自分のユーザー名になります。	Original author for reposts; your username otherwise.	리포스트는 원 게시자, 그 외에는 본인 사용자 이름입니다.	转发使用原作者，其他帖子使用自己的用户名。
+言語	Language	언어	语言
+である	Is	일치	等于
+Xが判定した投稿の言語です。	Language detected by X.	X가 판별한 게시물 언어입니다.	由 X 检测到的帖子语言。
+いいね・リポスト・返信・引用・ブックマークの合計です。いずれかの数値が不明な投稿は判定できません。	Sum of likes, reposts, replies, quotes and bookmarks. Posts with unknown counts cannot be evaluated.	좋아요·리포스트·답글·인용·북마크의 합계입니다. 수치가 하나라도 없으면 판별할 수 없습니다.	点赞、转发、回复、引用和收藏的总和。任一数值未知时无法判断。
+反応合計 ÷ 表示回数 × 100（%）。表示回数が0または不明、反応数が不明な投稿は判定できません。	Total engagements ÷ views × 100 (%). Cannot evaluate if views are zero or counts are unknown.	총 반응 수 ÷ 조회 수 × 100 (%). 조회 수가 0이거나 수치가 없으면 판별할 수 없습니다.	互动总数 ÷ 浏览量 × 100（%）。浏览量为零或数值未知时无法判断。
+曜日	Day of week	요일	星期
+日曜日	Sunday	일요일	星期日
+月曜日	Monday	월요일	星期一
+火曜日	Tuesday	화요일	星期二
+水曜日	Wednesday	수요일	星期三
+木曜日	Thursday	목요일	星期四
+金曜日	Friday	금요일	星期五
+土曜日	Saturday	토요일	星期六
+引用投稿	Quote post	인용 게시물	引用帖子
+日時を入力してください	Enter a date and time	날짜와 시간을 입력하세요	请输入日期和时间
+キーワードを入力してください	Enter a keyword	키워드를 입력하세요	请输入关键词
+投稿IDまたは投稿URLを入力してください	Enter a post ID or URL	게시물 ID 또는 URL을 입력하세요	请输入帖子 ID 或 URL
+値を入力してください	Enter a value	값을 입력하세요	请输入数值
+投稿の種類がすべて除外されます	All post types would be excluded	모든 게시물 유형이 제외됩니다	所有帖子类型都将被排除
+「以降」の日時が「より前」の日時より後になっています	Start date is later than end date	시작 날짜가 종료 날짜보다 늦습니다	开始日期晚于结束日期
+いいね数の範囲が成り立ちません	Invalid likes range	좋아요 수 범위가 잘못되었습니다	点赞数范围无效
+リポスト数の範囲が成り立ちません	Invalid reposts range	리포스트 수 범위가 잘못되었습니다	转发数范围无效
+項目の選択に戻る	Back to filter types	항목 선택으로 돌아가기	返回条件选择
+絞り込み条件を追加	Add filter	필터 추가	添加筛选条件
+除外条件を追加	Add exclusion	제외 조건 추가	添加排除条件
+追加済み	Added	추가됨	已添加
+その他の項目	More fields	기타 항목	更多条件
+比較方法	Comparison	비교 방식	匹配方式
+外す	Remove	제거	移除
+更新	Update	수정	更新
+追加	Add	추가	添加
+引用	Quote	인용	引用
+投稿	Post	게시물	帖子
+元投稿日時不明	Original date unknown	원 게시 시간 불명	原帖时间未知
+日時不明	Date unknown	시간 불명	时间未知
+削除にはブラウザへの保存が必要です	Browser storage is required to delete	삭제하려면 브라우저 저장이 필요합니다	删除需要启用浏览器保存
+削除	Delete	삭제	删除
+メモリのみ	Memory only	메모리만	仅内存
+（本文なし）	(No text)	(본문 없음)	（无正文）
+動画サムネイルを開く	Open video thumbnail	동영상 썸네일 열기	打开视频缩略图
+画像を開く	Open image	이미지 열기	打开图片
+動画サムネイル	Video thumbnail	동영상 썸네일	视频缩略图
+投稿画像	Post image	게시물 이미지	帖子图片
+動画	Video	동영상	视频
+接続しています	Connecting	연결 중	正在连接
+条件に一致する投稿はありません	No matching posts	조건에 맞는 게시물이 없습니다	没有符合条件的帖子
+投稿はまだ取得していません	No posts fetched yet	아직 가져온 게시물이 없습니다	尚未获取帖子
+条件を外すか変更してください。	Remove or change your filters.	필터를 제거하거나 변경하세요.	请移除或修改筛选条件。
+「投稿を取得」で一覧を作成します。	Select Fetch posts to build your list.	게시물 가져오기를 눌러 목록을 만드세요.	点击“获取帖子”生成列表。
+固定	Pinned	고정	置顶
+いいね	Likes	좋아요	点赞
+メディア	Media	미디어	媒体
+Xで開く	Open in X	X에서 열기	在 X 中打开
+カーソルが循環しました	Repeated pagination cursor	페이지 커서가 반복되었습니다	分页游标重复
+取得を停止しました。	Fetching stopped.	가져오기를 중지했습니다.	已停止获取。
+取得を終了しました。	Fetching finished.	가져오기가 완료되었습니다.	获取结束。
+全て取得できていない可能性があります。	Some posts may not have been fetched.	일부 게시물을 가져오지 못했을 수 있습니다.	可能未获取全部帖子。
+一部の削除API定義が利用できません。	Some deletion API definitions are unavailable.	일부 삭제 API 정의를 사용할 수 없습니다.	部分删除 API 定义不可用。
+公開状態を確認できません	Cannot determine account visibility	계정 공개 상태를 확인할 수 없습니다	无法确认账户公开状态
+取得用タブを開けません。ポップアップを許可してください	Cannot open fetch tab. Allow pop-ups.	가져오기 탭을 열 수 없습니다. 팝업을 허용하세요.	无法打开获取标签页。请允许弹出窗口。
+停止しました。	Stopped.	중지했습니다.	已停止。
+取得できる範囲の末尾に達しました。	Reached the end of available posts.	가져올 수 있는 게시물의 끝에 도달했습니다.	已到达可获取范围的末尾。
+停止しています…	Stopping…	중지 중…	正在停止…
+このアカウントの保存データ（結果不明の記録を含む）を消去しますか？	Clear this account's saved data, including records with unknown outcomes?	이 계정의 저장 데이터(결과 불명 기록 포함)를 삭제할까요?	清除此账户保存的数据（包括结果未知的记录）吗？
+保存済みデータを消去しました。	Saved data cleared.	저장 데이터를 삭제했습니다.	已清除保存的数据。
+削除には永続保存が必要です	Persistent storage is required to delete	삭제하려면 영구 저장이 필요합니다	删除需要持久化存储
+候補または条件が変更されました。再取得してください	Posts or filters changed. Fetch again.	게시물 또는 조건이 변경되었습니다. 다시 가져오세요.	帖子或条件已更改，请重新获取。
+対象が不正です	Invalid target	대상이 올바르지 않습니다	目标无效
+停止しました。残りは選び直せます。	Stopped. You can select the remaining posts again.	중지했습니다. 남은 게시물을 다시 선택할 수 있습니다.	已停止。可以重新选择剩余帖子。
+API定義を確認しています	Checking API definitions	API 정의 확인 중	正在检查 API 定义
+アカウントが変更されました。ツールを閉じて開き直してください	Account changed. Close and reopen the tool.	계정이 변경되었습니다. 도구를 닫고 다시 여세요.	账户已更改，请关闭并重新打开工具。
+API定義を再解析しました。	API definitions refreshed.	API 정의를 다시 분석했습니다.	已重新解析 API 定义。
+別のタブでツールを実行中です	Tool is running in another tab	다른 탭에서 도구가 실행 중입니다	工具正在其他标签页运行
+このブラウザに保存できないため、削除は使えません	Deletion unavailable because browser storage failed	이 브라우저에 저장할 수 없어 삭제할 수 없습니다	无法在此浏览器中保存数据，因此无法删除
+接続しました	Connected	연결되었습니다	已连接
+接続失敗	Connection failed	연결 실패	连接失败
+未取得の投稿がある可能性があります。	Some posts may not have been fetched.	아직 가져오지 못한 게시물이 있을 수 있습니다.	可能还有未获取的帖子。
+リポスト日時が不明な場合は、元投稿の日時で絞り込みます。	If the repost date is unknown, filters use the original post date.	리포스트 날짜를 알 수 없으면 원 게시 날짜로 필터링합니다.	转发时间未知时，按原帖时间筛选。
+条件で絞って、	Filter your posts,	조건으로 필터링하고,	按条件筛选，
+一括ツイ消し	delete in bulk	한 번에 삭제	批量删除推文
+本体広告なし完全無料のX投稿削除ツールです。アカウント連携やインストールは不要です。	Free X post deletion tool with no ads in the tool itself. No account linking or installation required.	도구 자체에 광고가 없는 무료 X 게시물 삭제 도구입니다. 계정 연동이나 설치가 필요 없습니다.	免费 X 帖子删除工具，工具本身无广告。无需账号关联或安装。
+ブックマークバーを表示	Show the bookmarks bar	북마크 바 표시	显示书签栏
+（Mac は	(Mac:	(Mac은	（Mac 为
+）	)	)	）
+ブックマークバー	Bookmarks bar	북마크 바	书签栏
+このボタンをバーへドラッグ	Drag this button to the bar	이 버튼을 바에 드래그	将此按钮拖到书签栏
+配布ページ	Download page	배포 페이지	下载页面
+x.com で実行	Run on x.com	x.com에서 실행	在 x.com 上运行
+ログインした状態で、登録した「ツイ消しツール」をクリック	While logged in, click your saved Tweet Cleaner bookmark.	로그인 상태에서 등록한 ‘트윗 삭제 도구’를 클릭하세요.	登录后，点击已保存的“推文清理工具”书签。
+ショートカットを追加	Add shortcut	단축어 추가	添加快捷指令
+ショートカットを入手	Get shortcut	단축어 받기	获取快捷指令
+開いた画面で「ショートカットを追加」をタップ	Tap Add Shortcut on the next screen.	열린 화면에서 ‘단축어 추가’를 탭하세요.	在打开的页面点击“添加快捷指令”。
+Webページで JavaScript を実行	Run JavaScript on Web Page	웹 페이지에서 JavaScript 실행	在网页上运行 JavaScript
+x.com で共有を開く	Open Share on x.com	x.com에서 공유 열기	在 x.com 打开共享
+ログイン中のXで、アドレスバー左の「≡」→「共有」	While logged in to X, tap the menu left of the address bar, then Share.	X에 로그인한 상태에서 주소창 왼쪽 메뉴 → 공유를 탭하세요.	登录 X 后，点击地址栏左侧菜单 → 共享。
+英語に翻訳	Translate to English	영어로 번역	翻译成英语
+共有	Share	공유	共享
+ブックマークに追加	Add bookmark	북마크 추가	添加书签
+ページを検索	Find on page	페이지에서 찾기	在页面中查找
+「ツイ消しツール」を選択	Choose Tweet Cleaner	‘트윗 삭제 도구’ 선택	选择“推文清理工具”
+共有シートの下の一覧から選択。初回はx.comへのアクセスを許可	Choose from the share sheet. Allow access to x.com on first use.	공유 시트 아래 목록에서 선택하세요. 처음에는 x.com 접근을 허용하세요.	在共享菜单下方选择。首次使用时允许访问 x.com。
+コピー	Copy	복사	复制
+リーディングリストに追加	Add to Reading List	읽기 목록에 추가	添加到阅读列表
+“ツイ消しツール”に	Allow Tweet Cleaner	‘트윗 삭제 도구’에	允许“推文清理工具”
+“x.com”へのアクセスを	to access x.com?	‘x.com’ 접근을	访问“x.com”
+許可しますか？		허용할까요?	吗？
+常に許可	Always Allow	항상 허용	始终允许
+1回だけ許可	Allow Once	한 번 허용	仅允许一次
+動かない場合は、設定 →「アプリ」→「ショートカット」→「詳細」で「スクリプトの実行を許可」をオンにしてください。	If it does not work, enable Allow Running Scripts in Settings → Apps → Shortcuts → Advanced.	작동하지 않으면 설정 → 앱 → 단축어 → 고급에서 스크립트 실행 허용을 켜세요.	若无法运行，请在设置 → App → 快捷指令 → 高级中启用允许运行脚本。
+ショートカットが使えない場合	If shortcuts are unavailable	단축어를 사용할 수 없는 경우	无法使用快捷指令时
+登録用コードをコピー	Copy bookmarklet code	등록 코드 복사	复制书签代码
+ブックマークに登録して使います	Save as a bookmark to use it.	북마크에 등록하여 사용합니다.	保存为书签后使用。
+コードをコピー	Copy code	코드 복사	复制代码
+アドレスバー左の「≡」→「ブックマークに追加」	Tap the menu left of the address bar → Add Bookmark.	주소창 왼쪽 메뉴 → 북마크 추가.	点击地址栏左侧菜单 → 添加书签。
+ブックマークの追加先…	Add bookmark to…	북마크 추가 위치…	将书签添加到…
+URLを書き換える	Replace the URL	URL 변경	替换 URL
+画面下の「次に追加: ブックマーク」をタップし、URLをコピーしたコードに置き換えて ✓	Tap Add to: Bookmarks at the bottom, replace the URL with the copied code and confirm.	하단의 북마크 추가 위치를 탭하고 URL을 복사한 코드로 바꾼 후 확인하세요.	点击底部的添加到书签，将 URL 替换为已复制代码并确认。
+次に追加: ブックマーク	Add to: Bookmarks	추가 위치: 북마크	添加到：书签
+ブックマークを編集	Edit bookmark	북마크 편집	编辑书签
+フォルダ	Folder	폴더	文件夹
+ブックマーク	Bookmarks	북마크	书签
+お気に入り	Favorites	즐겨찾기	个人收藏
+ログイン中のXでアドレスバーをタップ → ブックマーク（本のアイコン）→「ツイ消しツール」	On X, tap the address bar → bookmarks (book icon) → Tweet Cleaner.	X에서 주소창 → 북마크(책 아이콘) → 트윗 삭제 도구를 탭하세요.	在 X 中点击地址栏 → 书签（书本图标）→ 推文清理工具。
+最近保存した項目	Recently saved	최근 저장 항목	最近保存
+ツイ消し…	Tweet Cleaner…	트윗 삭제…	推文清理…
+このページをブックマーク	Bookmark this page	이 페이지 북마크	将此页加入书签
+右上のメニュー（⋮）→ 星のボタン	Tap the top-right menu (⋮), then the star.	오른쪽 위 메뉴(⋮) → 별 버튼.	点击右上角菜单（⋮）→ 星形按钮。
+画面下に出る「ブックマークを保存しました」をタップし、URLをコピーしたコードに置き換え	Tap the saved bookmark notice and replace its URL with the copied code.	하단의 북마크 저장 알림을 탭하고 URL을 복사한 코드로 바꾸세요.	点击底部书签已保存的提示，将 URL 替换为复制的代码。
+ブックマークを保存しました	Bookmark saved	북마크 저장됨	书签已保存
+モバイルのブックマーク	Mobile bookmarks	모바일 북마크	移动设备书签
+名前	Name	이름	名称
+ログイン中のXでアドレスバーに「ツイ消しツール」と入力し、星マークの候補をタップ	On X, type Tweet Cleaner in the address bar and tap the starred suggestion.	X에서 주소창에 트윗 삭제 도구를 입력하고 별 표시된 항목을 탭하세요.	在 X 的地址栏输入“推文清理工具”，点击带星标的建议。
+ツイ消し	Tweet Cleaner	트윗 삭제	推文清理
+削除は取り消せません。	Deletion cannot be undone.	삭제는 취소할 수 없습니다.	删除无法撤销。
+広告	Ad	광고	广告
+登録用コード	Bookmarklet code	등록 코드	书签代码
+ドラッグできない場合	If dragging is unavailable	드래그할 수 없는 경우	无法拖动时
+任意のブックマークを作り、URLをこのコードに置き換えてください。	Create a bookmark and replace its URL with this code.	북마크를 만든 후 URL을 이 코드로 바꾸세요.	创建任意书签并将 URL 替换为此代码。
+拡張機能	Browser extension	브라우저 확장 프로그램	浏览器扩展
+ZIPをダウンロードして解凍	Download and unzip the ZIP file	ZIP 다운로드 후 압축 해제	下载并解压 ZIP
+でデベロッパーモードをオン	: enable Developer mode	에서 개발자 모드 켜기	中启用开发者模式
+「パッケージ化されていない拡張機能を読み込む」で解凍先を選択	Select Load unpacked and choose the extracted folder.	압축해제된 확장 프로그램 로드를 선택하고 폴더를 지정하세요.	点击加载已解压的扩展程序并选择文件夹。
+x.com で拡張機能のアイコンをクリック	Click the extension icon on x.com	x.com에서 확장 프로그램 아이콘 클릭	在 x.com 点击扩展图标
+データの扱い	Data handling	데이터 처리	数据处理
+取得した投稿はこのブラウザ内にだけ保存されます。パスワードは不要です。「FxTwitterで一括取得」を選んだ場合のみ、公開ユーザー名・ユーザーIDを取得用ページに渡し、FxTwitterへ公開投稿を問い合わせます（認証情報は送信しません）。	Fetched posts are stored only in this browser. No password is required. Only if you choose FxTwitter, your public username and user ID are sent to the fetch page to request public posts from FxTwitter (no credentials are sent).	가져온 게시물은 이 브라우저에만 저장됩니다. 비밀번호는 필요 없습니다. FxTwitter를 선택한 경우에만 공개 사용자 이름과 ID를 가져오기 페이지에 전달하여 공개 게시물을 요청합니다(인증 정보는 전송하지 않습니다).	获取的帖子仅保存在此浏览器中，无需密码。仅选择 FxTwitter 时，会向获取页面提供公开用户名和用户 ID，以向 FxTwitter 请求公开帖子（不发送认证信息）。
+Xの非公式APIを使うため、取得漏れや仕様変更があり得ます。FxTwitterのレート制限時は待機して取得を再開します。それ以外の通信エラーやXのレート制限時は停止し、自動で再送しません。	X's unofficial API may omit posts or change. FxTwitter reads wait and resume on rate limits. Other network errors and X rate limits stop the operation without automatic retries.	X의 비공식 API는 게시물을 누락하거나 변경될 수 있습니다. FxTwitter 요청 한도에 도달하면 대기 후 재개합니다. 그 외 통신 오류나 X 요청 한도에 도달하면 자동 재시도 없이 중지합니다.	使用 X 的非官方 API，可能存在遗漏或接口变化。FxTwitter 遇到限流时等待后继续获取。其他网络错误或 X 限流时停止，不会自动重试。
+プライバシーポリシー	Privacy policy	개인정보 처리방침	隐私政策
+利用規約	Terms of use	이용약관	使用条款
+登録用コード（テキスト）	Bookmarklet code (text)	등록 코드(텍스트)	书签代码（文本）
+コピーしました	Copied	복사했습니다	已复制
+コードを選択してコピーしてください	Select and copy the code	코드를 선택해 복사하세요	请选择并复制代码
+ショートカット準備中	Shortcut coming soon	단축어 준비 중	快捷指令尚未发布
+現在は下のブックマーク登録手順をご利用ください。	Use the bookmark setup steps below for now.	현재는 아래 북마크 등록 절차를 이용하세요.	目前请使用下方书签注册步骤。
+PCでの登録手順	Desktop setup steps	PC 등록 절차	电脑设置步骤
+ブックマークバーへドラッグしてください	Drag to your bookmarks bar	북마크 바로 드래그하세요	拖动到书签栏
+GitHub（ソースコード）	GitHub (source code)	GitHub (소스 코드)	GitHub（源代码）
+公開投稿の取得	Fetching public posts	공개 게시물 가져오기	获取公开帖子
+ツイ消しツールからの要求を待っています。	Waiting for Tweet Cleaner.	트윗 삭제 도구의 요청을 기다리는 중입니다.	正在等待推文清理工具的请求。
+公開投稿の取得状況	Public post fetch progress	공개 게시물 가져오기 진행률	公开帖子获取进度
+FxTwitterを使用します。認証情報は送信されません。完了するとこのタブは閉じます。	Uses FxTwitter. No credentials are sent. This tab closes when finished.	FxTwitter를 사용합니다. 인증 정보는 전송되지 않습니다. 완료하면 이 탭이 닫힙니다.	使用 FxTwitter。不发送认证信息。完成后此标签页将关闭。
+取得を停止しました	Fetching stopped	가져오기를 중지했습니다	已停止获取
+取得完了	Fetch complete	가져오기 완료	获取完成
+取得上限に達しました	Fetch limit reached	가져오기 한도 도달	已达到获取上限
+ツイ消しツールから開いてください。	Open this page from Tweet Cleaner.	트윗 삭제 도구에서 열어 주세요.	请通过推文清理工具打开此页面。
+X（x.com）を開いてから実行してください。	Open X (x.com) before running the tool.	X(x.com)를 열고 실행하세요.	请先打开 X（x.com）再运行。
+ブラウザを選択	Choose browser	브라우저 선택	选择浏览器
+ブラウザ上部のアドレスバーの下にブックマークバーが表示された状態	Bookmarks bar shown beneath the address bar	주소창 아래에 북마크 바가 표시된 상태	地址栏下方显示书签栏
+ページ上の「ツイ消しツール」ボタンをブックマークバーまでドラッグする様子	Drag the Tweet Cleaner button to the bookmarks bar	트윗 삭제 도구 버튼을 북마크 바로 드래그	将推文清理工具按钮拖到书签栏
+x.comを開き、ブックマークバーの「ツイ消しツール」をクリックするとツールが開く様子	Open x.com and click the Tweet Cleaner bookmark	 x.com에서 트윗 삭제 도구 북마크 클릭	打开 x.com 并点击推文清理工具书签
+配布ページの「ショートカットを入手」から、ショートカットAppで「ショートカットを追加」をタップする	Get the shortcut and tap Add Shortcut	단축어를 받은 후 단축어 추가를 탭	获取快捷指令后点击添加
+x.comでアドレスバー左の三本線メニューを開き、「共有」を選ぶ	Open the address bar menu on x.com and select Share	x.com 주소창 메뉴에서 공유 선택	打开 x.com 地址栏菜单并选择共享
+共有シートの下の一覧から「ツイ消しツール」を選び、初回はアクセスを許可する	Choose Tweet Cleaner from the share sheet and allow access on first use	공유 시트에서 트윗 삭제 도구를 선택하고 처음에는 접근 허용	在共享菜单中选择推文清理工具，首次使用时允许访问
+アドレスバー左の三本線メニューを開き、「ブックマークに追加」を選ぶ	Open the address bar menu and select Add Bookmark	주소창 메뉴에서 북마크 추가 선택	打开地址栏菜单并添加书签
+画面下に出る「次に追加: ブックマーク」をタップし、URLをコピーしたコードに置き換えてチェックを押す	Tap Add to Bookmarks, replace the URL and confirm	북마크 추가 위치를 탭하고 URL 변경 후 확인	点击添加到书签，替换 URL 后确认
+x.comでアドレスバーをタップし、ブックマークのタブを開いて「ツイ消しツール」をタップする	Open bookmarks on x.com and select Tweet Cleaner	x.com에서 북마크를 열고 트윗 삭제 도구 선택	在 x.com 打开书签并选择推文清理工具
+Chromeの右上のメニューを開き、星のボタンでブックマークに追加する	Open Chrome's top-right menu and tap the star	Chrome 오른쪽 위 메뉴에서 별 버튼 탭	打开 Chrome 右上角菜单，点击星形按钮
+下部に出る「ブックマークを保存しました」をタップし、URLをコピーしたコードに置き換える	Tap the bookmark saved notice and replace the URL	북마크 저장 알림을 탭하고 URL 변경	点击书签已保存提示并替换 URL
+x.comでアドレスバーに「ツイ消しツール」と入力し、星マークの付いた候補をタップする	Type Tweet Cleaner in the address bar on x.com and tap the starred result	x.com 주소창에 트윗 삭제 도구를 입력하고 별 표시 항목 선택	在 x.com 地址栏输入推文清理工具并点击星标结果
+取得を開始しています…	Starting fetch…	가져오기 시작 중…	正在开始获取…
+ログイン中のアカウントを確認できません	Cannot verify the signed-in account	로그인된 계정을 확인할 수 없습니다	无法验证已登录账户
+Xにログインしてください	Sign in to X	X에 로그인하세요	请登录 X
+アカウント情報が一致しません	Account information does not match	계정 정보가 일치하지 않습니다	账户信息不匹配
+ログイン中のアカウントを再確認できません。処理を停止します。	Cannot recheck signed-in account. Stopping.	로그인된 계정을 다시 확인할 수 없어 중지합니다.	无法重新验证登录账户，已停止。
+対応する削除API定義がありません	No matching deletion API definition	해당 삭제 API 정의가 없습니다	缺少相应删除 API 定义
+対象投稿の所有者またはIDが不正です	Invalid post owner or ID	게시물 소유자 또는 ID가 잘못되었습니다	帖子所有者或 ID 无效
+現在のWebpack main.jsを一意に特定できません。Xを再読み込みしてください。	Cannot identify the current main.js. Reload X.	현재 main.js를 확인할 수 없습니다. X를 새로고침하세요.	无法确定当前 main.js，请重新加载 X。
+main.jsのサイズが不正です	Invalid main.js size	main.js 크기가 올바르지 않습니다	main.js 大小无效
+FxTwitterの応答形式が不明	Unknown FxTwitter response format	FxTwitter 응답 형식을 알 수 없습니다	未知 FxTwitter 响应格式
+FxTwitterの応答がタイムアウトしました	FxTwitter response timed out	FxTwitter 응답 시간 초과	FxTwitter 响应超时
+取得タブが閉じられました	Fetch tab was closed	가져오기 탭이 닫혔습니다	获取标签页已关闭
+次ページカーソルが不明	Unknown next-page cursor	다음 페이지 커서를 알 수 없습니다	下一页游标未知
+不正なカーソル	Invalid cursor	잘못된 커서	无效游标
+停止しました	Stopped	중지했습니다	已停止
+X APIのレート制限（HTTP 429）に達しました。自動再送せず停止します。時間をおいてから再開してください	X API rate limit reached (HTTP 429). Stopped without retrying. Wait before resuming.	X API 요청 한도(HTTP 429)에 도달했습니다. 재시도하지 않고 중지합니다. 시간이 지난 후 재개하세요.	已达到 X API 请求限制（HTTP 429）。停止且不重试，请稍后继续。
+API定義が不正です	Invalid API definition	API 정의가 잘못되었습니다	API 定义无效
+保存領域が使用中です	Storage is in use	저장 공간이 사용 중입니다	存储空间正在使用
+保存失敗	Saving failed	저장 실패	保存失败
+X をブラウザで開いてください	Open X in your browser.	X를 브라우저에서 열어 주세요.	请在浏览器中打开 X。
+前回の取得を再開しますか？	Resume the previous collection?	이전 가져오기를 재개할까요?	继续上次获取吗？
+前回の取得が途中で終了しています。	The previous collection ended before completion.	이전 가져오기가 중간에 종료되었습니다.	上次获取尚未完成。
+続きから取得	Resume collection	이어서 가져오기	继续获取
+保存した位置から取得を再開します。	Resume from the saved position.	저장된 위치부터 다시 가져옵니다.	从已保存的位置继续获取。
+最初から取得	Start from the beginning	처음부터 가져오기	从头获取
+新しい投稿も含め、先頭から取得します。	Fetch from the beginning, including newer posts.	새 게시물을 포함해 처음부터 가져옵니다.	从头获取，包括较新的帖子。
+スマホの手順はこちら	Mobile instructions	스마트폰 사용 방법	查看手机操作步骤
+PCの手順はこちら	Desktop instructions	PC 사용 방법	查看电脑操作步骤
+FxTwitterのレート制限により待機中	Waiting for FxTwitter rate limit to reset	FxTwitter 요청 한도 해제 대기 중	正在等待 FxTwitter 请求限制解除
+取得完了。	Fetching complete.	가져오기 완료.	获取完成。
+取得上限に達しました。続きから取得できます。	Fetch limit reached. You can resume.	가져오기 한도에 도달했습니다. 이어서 가져올 수 있습니다.	已达到获取上限，可以继续获取。
+一部の投稿を削除できません。	Some posts cannot be deleted.	일부 게시물을 삭제할 수 없습니다.	部分帖子无法删除。
+並べ替え	Sort	정렬	排序
+並べ替え項目	Sort by	정렬 기준	排序依据
+並び順	Sort order	정렬 순서	排序顺序
+新しい順	Newest first	최신순	最新优先
+古い順	Oldest first	오래된 순	最早优先
+多い順	Highest first	높은 순	从高到低
+少ない順	Lowest first	낮은 순	从低到高
+適用	Apply	적용	应用
+本文なし	No text	본문 없음	无正文
+空欄で本文なし	Leave blank for no text	비워 두면 본문 없음	留空匹配无正文
+言語情報が不明	Unknown language	언어 정보 불명	语言信息未知
+メディア中心（qme）	Media-oriented (qme)	미디어 중심 (qme)	媒体为主（qme）
+ハッシュタグ中心（qht）	Hashtag-oriented (qht)	해시태그 중심 (qht)	话题标签为主（qht）
+短文・特殊テキスト（qst）	Special text (qst)	특수 텍스트 (qst)	特殊文本（qst）
+動作環境	Compatibility	지원 환경	运行环境
+以下の環境で動作確認済みです。	Tested in the following environments.	다음 환경에서 동작을 확인했습니다.	已在以下环境中验证可正常运行。
+上記以外の環境でも動作する可能性がありますが、動作は保証していません。	Other environments may work, but compatibility is not guaranteed.	위 환경 외에서도 동작할 수 있지만 정상 동작을 보장하지 않습니다.	其他环境也可能正常运行，但不保证兼容性。
+開発者からのコメント	A note from the developer	개발자의 메시지	开发者寄语
+ツイ消しツール v1.0.0 を公開してから早3年半が経ちました。これは、ちょうど「黒歴史クリーナー」がサービスを終了し、困っていた友人のために作成したものでした。（この名前を覚えている人もどれくらいいるのでしょうか）	Three and a half years have already passed since I released Tweet Cleaner v1.0.0. I originally made it for a friend who was struggling after the service called “Kurorekishi Cleaner” shut down. (I wonder how many people still remember that name.)	트윗 삭제 도구 v1.0.0을 공개한 지 벌써 3년 반이 지났습니다. 당시 ‘쿠로레키시 클리너(黒歴史クリーナー)’가 서비스를 종료해 곤란해하던 친구를 위해 만든 도구였습니다. (이 이름을 아직 기억하는 분이 얼마나 계실까요?)	自推文清理工具 v1.0.0 发布以来，转眼已过去三年半。那时正值「黑历史清理器（黒歴史クリーナー）」停止服务，我为了帮助为此感到困扰的朋友而制作了这个工具。（如今还有多少人记得这个名字呢？）
+この3年半の間に、Twitter は X へと名前を変え、無料だった API も有料化していくなど、変革を目の当たりにしてきたように感じます。最近では X 本体のコードの書き換えも進み、v2.0.0 はおそらく1年ほど使用できない状態が続いていたと思われます。	Over these three and a half years, I feel that I have witnessed major changes, from Twitter becoming X to previously free APIs becoming paid. More recently, X's own code has undergone further rewrites, and I believe v2.0.0 was unusable for roughly a year.	지난 3년 반 동안 Twitter가 X로 이름을 바꾸고 무료였던 API도 유료화되는 등 여러 변화를 직접 지켜본 것 같습니다. 최근에는 X 자체 코드의 개편도 진행되어 v2.0.0은 아마 1년 정도 사용할 수 없는 상태였던 것으로 보입니다.	这三年半里，Twitter 更名为 X，原本免费的 API 也逐步转为收费，我感觉自己亲眼见证了这些变化。近来 X 自身的代码也在不断重写，我想 v2.0.0 大概已经有一年左右无法使用了。
+そんな中、今回 v3.0.0 を作成するきっかけとなったのは、未だに v2.0.0 の配布サイトに1日数百から千ほどのアクセスがあり、需要を感じていたからです。	What prompted me to develop v3.0.0 was that the v2.0.0 distribution site was still receiving several hundred to around a thousand visits a day, which made me realize there was still demand.	그런 상황에서 이번에 v3.0.0을 만들게 된 계기는 v2.0.0 배포 사이트에 여전히 하루 수백에서 천 회 정도의 접속이 있어 수요가 남아 있다고 느꼈기 때문입니다.	在这样的背景下，我之所以开发这次的 v3.0.0，是因为 v2.0.0 的发布网站至今每天仍有数百至约一千次访问，让我感受到了大家的需求。
+ツイ消しツールは非公式ツールのため、開発者からも使用はおすすめいたしません。それでも、誰かの「消したい」という願いに少しでも寄り添うことができたのであれば幸いです。	Tweet Cleaner is an unofficial tool, so even as its developer, I do not recommend using it. Nevertheless, I would be glad if it could, even in a small way, help someone who wishes to delete their posts.	트윗 삭제 도구는 비공식 도구이므로 개발자인 저 역시 사용을 권장하지 않습니다. 그럼에도 누군가의 ‘지우고 싶다’는 바람에 조금이나마 도움이 되었다면 기쁘겠습니다.	推文清理工具是非官方工具，因此即便作为开发者，我也不建议使用。不过，如果它能为某个人「想要删除」的愿望提供哪怕一点帮助，我也会感到欣慰。

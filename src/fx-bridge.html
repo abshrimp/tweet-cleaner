@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ja">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1DA1F2">
+  <title>ツイ消しツール | 公開投稿の取得</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #f5f8fa;
+      color: #0f1419;
+      font: 15px/1.6 system-ui, -apple-system, 'Hiragino Sans', 'Noto Sans JP', sans-serif
+    }
+
+    main {
+      background: #fff;
+      border: 1px solid #e1e8ed;
+      border-radius: 14px;
+      padding: 28px;
+      width: min(420px, calc(100% - 32px))
+    }
+
+    .top {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px
+    }
+
+    .logo {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: #1DA1F2;
+      color: #fff;
+      display: grid;
+      place-items: center;
+      flex: none
+    }
+
+    h1 {
+      font-size: 18px;
+      margin: 0
+    }
+
+    #status {
+      margin: 0 0 12px;
+      font-weight: 600
+    }
+
+    .track {
+      height: 6px;
+      border-radius: 3px;
+      background: #e1e8ed;
+      overflow: hidden
+    }
+
+    .track span {
+      display: block;
+      height: 100%;
+      width: 0;
+      background: #1DA1F2;
+      border-radius: 3px
+    }
+
+    .track[data-state=running] span {
+      width: 34%;
+      animation: travel 1.35s ease-in-out infinite
+    }
+
+    .track[data-state=done] span {
+      width: 100%
+    }
+
+    .track[data-state=stopped] span {
+      width: 0
+    }
+
+    .track[data-state=error] span {
+      width: 0
+    }
+
+    @keyframes travel {
+      from {
+        transform: translateX(-100%)
+      }
+
+      to {
+        transform: translateX(300%)
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      .track[data-state=running] span {
+        animation: none;
+        transform: translateX(95%)
+      }
+    }
+
+    main {
+      box-sizing: border-box
+    }
+
+    p.n {
+      color: #536471;
+      font-size: 13px;
+      margin: 12px 0 18px
+    }
+
+    button {
+      font: inherit;
+      font-weight: 700;
+      height: 40px;
+      padding: 0 18px;
+      border-radius: 8px;
+      border: 1px solid #e1e8ed;
+      background: #fff;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px
+    }
+
+    button:hover {
+      background: #f5f8fa
+    }
+
+    :focus-visible {
+      outline: 2px solid #1DA1F2;
+      outline-offset: 2px
+    }
+
+  </style>
+  <main>
+    <div class="top"><span class="logo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a4.5 4.5 0 1 1 .8-8.9A6 6 0 0 1 19 10.5 3.8 3.8 0 0 1 18 18"/><path d="M12 12v8M9 17l3 3 3-3"/></svg></span>
+      <h1>公開投稿の取得</h1>
+    </div>
+    <p id="status" role="status">ツイ消しツールからの要求を待っています。</p>
+    <div id="progress" class="track" role="progressbar" aria-label="公開投稿の取得状況" data-state="idle"><span></span></div>
+    <p class="n">FxTwitterを使用します。認証情報は送信されません。完了するとこのタブは閉じます。</p><button id="stop"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="1.5"/></svg>停止</button>
+  </main>
+  <script>__I18N_SOURCE__
+const bridgeI18n=makeI18n(document.documentElement,"tweet-cleaner-site-language",new URLSearchParams(location.search).get("lang"));document.documentElement.lang=bridgeI18n.lang;bridgeI18n.start();</script>
+  <script src="fx-bridge.js?v=4"></script>
+
+</html>

@@ -1,0 +1,35 @@
+name: Test
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Unit tests
+        run: npm test
+      - name: Build
+        run: npm run build
+      - name: Upload bookmarklet image
+        uses: actions/upload-artifact@v7
+        with:
+          name: cleanup-image
+          path: |
+            artifacts/cleanup.png
+            bookmarklet/payload.json
+            bookmarklet/bookmarklet.txt
+          if-no-files-found: error
+      - run: pip install playwright==1.51.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python tests/browser_test.py
+      - run: python tests/landing_test.py
+      - run: python tests/bridge_browser_test.py
+      - run: python tests/i18n_browser_test.py
+      - run: python tests/image_loader_browser_test.py

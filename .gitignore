@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+.DS_Store
+*.log
+.env
+.env.*
+bookmarklet/
+extension/
+legacy-redirect/
+test-results/
+artifacts/
