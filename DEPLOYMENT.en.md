@@ -20,7 +20,7 @@ Create a Pages project under Workers & Pages and connect the GitHub repository `
 | `PAYLOAD_IMAGE_URL` | Optional: HTTPS URL of the source archive PNG |
 | `ADS_ENABLED` | `true` (default) or `false` |
 
-Set `SITE_URL` to the actual production HTTPS origin without a path. The default is in `site.json`. If the assigned production URL differs, update `site.json` and the public links in both READMEs. Preview builds use the production bridge.
+Set `SITE_URL` to the actual production HTTPS origin without a path. The default is in `site.json`. If the assigned production URL differs, update `site.json` and the public links in all four language versions of the README. Preview builds use the production bridge.
 
 Pushes to `main` trigger Cloudflare builds and deployments. GitHub Actions runs tests only; generated files do not need to be committed.
 

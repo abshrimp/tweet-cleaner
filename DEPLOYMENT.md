@@ -20,7 +20,7 @@ Cloudflare の Workers & Pages から Pages プロジェクトを作成し、Git
 | `PAYLOAD_IMAGE_URL` | 任意：コード格納 PNG の HTTPS URL |
 | `ADS_ENABLED` | `true`（既定）または `false` |
 
-`SITE_URL` には Cloudflare が発行した本番 URL（HTTPS のオリジン、パスなし）を設定します。既定値は `site.json` にあります。実際の本番 URL が異なる場合は `site.json` と README の公開リンクも更新してください。プレビューでも本番のブリッジを使用します。
+`SITE_URL` には Cloudflare が発行した本番 URL（HTTPS のオリジン、パスなし）を設定します。既定値は `site.json` にあります。実際の本番 URL が異なる場合は `site.json` と 全4言語の README の公開リンクも更新してください。プレビューでも本番のブリッジを使用します。
 
 `main` への push で Cloudflare が自動ビルド・デプロイします。GitHub Actions はテスト専用です。ビルド生成物はコミット不要です。
 
