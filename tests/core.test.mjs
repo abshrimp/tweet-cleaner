@@ -414,13 +414,20 @@ test(
     assert.equal(live.registry.operations.SearchTimeline.features[missing], true);
     assert.deepEqual(live.fallbackFeatures, []);
   });
-test('unknown field toggles still reject operations; defaulted feature names are reported', () => {
+test('unknown field toggles default to false and known defaults are preserved', () => {
   const resolved = resolveMain(extractMain(def('Viewer', ['unknown_a', 'unknown_b'], [
-    'unknown_toggle'
+    'unknown_toggle', 'withGrokTranslatedBio', 'withPayments'
   ])), {});
-  assert.equal(resolved.registry.operations.Viewer, undefined);
+  assert.deepEqual(resolved.registry.operations.Viewer.fieldToggles, {
+    unknown_toggle: false, withGrokTranslatedBio: true, withPayments: false
+  });
   assert.deepEqual(resolved.fallbackFeatures, ['unknown_a', 'unknown_b']);
-  assert.match(resolved.diagnostics.join(' '), /Field toggles.*unknown_toggle/);
+  assert.deepEqual(resolved.fallbackToggles, ['unknown_toggle']);
+  assert.deepEqual(resolved.diagnostics, []);
+});
+test('invalid field toggle names still invalidate definitions', () => {
+  const r = extractMain(def('Viewer', [], ['__proto__']));
+  assert.equal(r.definitions.Viewer, undefined);
 });
 test('only declared features are emitted, with live booleans taking precedence', () => {
   const record = extractMain(def('Viewer', ['unknown_a', 'unknown_b', 'unknown_c']));
