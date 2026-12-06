@@ -264,10 +264,10 @@ test('static definitions extract metadata, flags resolved from initial state wit
     withPayments: false
   });
 });
-test('unknown flags and conflicting IDs cannot activate operations', () => {
+test('unknown features default to false; conflicting IDs cannot activate operations', () => {
   const r = resolveMain(extractMain(js), {});
-  assert.equal(r.registry.operations.UserOriginalsTimeline, undefined);
-  assert.match(r.diagnostics.join(' '), /flag_a/);
+  assert.deepEqual(r.registry.operations.UserOriginalsTimeline.features, {flag_a: false, flag_b: false});
+  assert.deepEqual(r.fallbackFeatures, ['flag_a', 'flag_b']);
   assert.equal(extractMain(js + ';' + def('Viewer', [], [], 'bbbbbbbbbbbbbbbbbbbbbb'))
     .definitions.Viewer, undefined);
 });
@@ -414,13 +414,19 @@ test(
     assert.equal(live.registry.operations.SearchTimeline.features[missing], true);
     assert.deepEqual(live.fallbackFeatures, []);
   });
-test('diagnostics distinguish all unknown feature flags and field toggles', () => {
+test('unknown field toggles still reject operations; defaulted feature names are reported', () => {
   const resolved = resolveMain(extractMain(def('Viewer', ['unknown_a', 'unknown_b'], [
     'unknown_toggle'
   ])), {});
   assert.equal(resolved.registry.operations.Viewer, undefined);
-  assert.match(resolved.diagnostics.join(' '),
-    /Feature flags.*unknown_a, unknown_b.*Field toggles.*unknown_toggle/);
+  assert.deepEqual(resolved.fallbackFeatures, ['unknown_a', 'unknown_b']);
+  assert.match(resolved.diagnostics.join(' '), /Field toggles.*unknown_toggle/);
+});
+test('only declared features are emitted, with live booleans taking precedence', () => {
+  const record = extractMain(def('Viewer', ['unknown_a', 'unknown_b', 'unknown_c']));
+  const resolved = resolveMain(record, {unknown_a: true, unknown_b: false, unknown_c: 'invalid', unrelated: true});
+  assert.deepEqual(resolved.registry.operations.Viewer.features, {unknown_a: true, unknown_b: false, unknown_c: false});
+  assert.deepEqual(resolved.fallbackFeatures, ['unknown_c']);
 });
 
 // Reproduce the user's observed response shape, with synthetic account and post IDs.

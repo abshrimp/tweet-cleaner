@@ -23,7 +23,7 @@ An unofficial browser tool for filtering, reviewing and bulk-deleting your own X
 - Review posts with image previews and expanded links; select individually or in bulk
 - Optional public timeline retrieval through FxTwitter
 - Local post storage and instant filtering of saved results
-- Discover API definitions from the currently loaded X JavaScript and cache them by build
+- Discover API definitions from the currently loaded X JavaScript and cache them by build. Missing boolean features declared by an operation default to `false`; live values take precedence. Unknown field toggles and conflicting definitions remain unsupported.
 - Four request intervals, destructive-action confirmation and stop-on-error behavior
 - Japanese, English, Korean and Simplified Chinese interfaces
 
