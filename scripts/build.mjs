@@ -1,3 +1,4 @@
+import { topics, helpPage } from "./help.mjs";
 import {
   readFile,
   writeFile,
@@ -156,7 +157,21 @@ for (const [file, path] of [
 await write('bookmarklet/_headers',
   '/fx-bridge*\n  Cross-Origin-Opener-Policy: unsafe-none\n  Cross-Origin-Embedder-Policy: unsafe-none\n  Cache-Control: no-cache\n  X-Robots-Tag: noindex\n/shortcut.js\n  Cache-Control: no-cache\n/bookmarklet.txt\n  Cache-Control: no-cache\n/extension.zip\n  Cache-Control: no-cache\n/cleanup.png\n  Cache-Control: no-cache\n  Access-Control-Allow-Origin: *\n  X-Robots-Tag: noindex\n/bookmarklet-image.txt\n  Cache-Control: no-cache\n  X-Robots-Tag: noindex\n/payload.json\n  Cache-Control: no-cache\n  X-Robots-Tag: noindex\n'
   );
+for (const slug of Object.keys(topics)) {
+  const content = await read(`src/help/${slug}.html`);
+  await write(`bookmarklet/${slug}.html`, helpPage(slug, origin, content));
+}
+await write("bookmarklet/help.css", await read("src/help/help.css"));
+await mkdir(new URL("bookmarklet/img/", base), { recursive: true });
+await write("bookmarklet/img/screenshot.webp", await readFile(new URL("assets/img/screenshot.webp", base)));
 await write('bookmarklet/robots.txt', `User-agent: *\nAllow: /\nSitemap: ${origin}/sitemap.xml\n`);
+for (const slug of Object.keys(topics)) {
+  const content = await read(`src/help/${slug}.html`);
+  await write(`bookmarklet/${slug}.html`, helpPage(slug, origin, content));
+}
+await write("bookmarklet/help.css", await read("src/help/help.css"));
+await mkdir(new URL("bookmarklet/img/", base), { recursive: true });
+await write("bookmarklet/img/screenshot.webp", await readFile(new URL("assets/img/screenshot.webp", base)));
 await write('bookmarklet/sitemap.xml', sitemap(origin));
 await write('bookmarklet/404.html',
   `<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>404 | ツイ消しツール</title><h1>ページが見つかりません / Page not found</h1><a href="/">ツイ消しツール / Tweet Cleaner</a></html>`
