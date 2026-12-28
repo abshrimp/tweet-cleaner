@@ -1,3 +1,4 @@
+import { topics } from "./help.mjs";
 import {
   mkdir,
   readFile,
@@ -113,6 +114,8 @@ export function landingPage(html, lang, origin, translations, {
   const head =
     `<meta name="description" content="${escape(l.desc)}"><link rel="canonical" href="${canonical}">${alternates(origin)}${iconTags(origin)}<meta property="og:type" content="website"><meta property="og:site_name" content="${escape(l.name)}"><meta property="og:url" content="${canonical}"><meta property="og:title" content="${escape(l.title)}"><meta property="og:description" content="${escape(l.desc)}"><meta property="og:locale" content="${l.og}">${Object.values(locales).filter(x=>x!==l).map(x=>`<meta property="og:locale:alternate" content="${x.og}">`).join('')}<meta property="og:image" content="${image}"><meta property="og:image:alt" content="${escape(l.name)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${escape(l.title)}"><meta name="twitter:description" content="${escape(l.desc)}"><meta name="twitter:image" content="${image}"><meta name="twitter:image:alt" content="${escape(l.name)}"><script type="application/ld+json">${json({'@context':'https://schema.org','@graph':[{'@type':'WebSite','@id':origin+'/#website',url:origin+'/',name:'ツイ消しツール',alternateName:['Tweet Cleaner','一括ツイ消しツール','x-delete'],inLanguage:Object.values(locales).map(x=>x.lang)},{'@type':'WebApplication','@id':canonical+'#app',name:l.name,url:canonical,description:l.desc,inLanguage:l.lang,applicationCategory:'UtilitiesApplication',operatingSystem:'Web browser',browserRequirements:'JavaScript and a signed-in X session',image,offers:{'@type':'Offer',price:'0',priceCurrency:'JPY'},isAccessibleForFree:true}]})}</script>`;
   html = html.replace('</head>', head + '</head>');
+  const guide = { ja: "使い方ガイド", en: "Guide (Japanese)", ko: "사용 가이드 (일본어)", zh: "使用指南（日语）" };
+  html = html.replace('<a href="/terms.html"', `<a href="/guide" hreflang="ja" data-no-i18n>${guide[lang]}</a><a href="/terms.html"`);
   const nav =
     `<nav aria-label="Language" style="display:flex;gap:12px;flex-wrap:wrap;width:100%;font-size:13px">${Object.entries(locales).map(([k,v])=>`<a href="${v.path}" hreflang="${v.lang}" lang="${v.lang}"${!auto&&k===lang?' aria-current="page"':''} data-no-i18n>${{ja:'日本語',en:'English',ko:'한국어',zh:'简体中文'}[k]}</a>`).join('')}</nav>`;
   html = html.replace(/<\/div>\s*<\/footer>/, nav + '</div></footer>');
@@ -146,7 +149,7 @@ export function sitemap(origin) {
   const localized = pages.map(page =>
     `  <url><loc>${origin + page.path}</loc>${links}</url>`
   );
-  const legal = ['/privacy', '/terms'].map(path =>
+  const standalone = ["/privacy", "/terms", ...Object.keys(topics).map(key => "/" + key)].map(path =>
     `  <url><loc>${origin + path}</loc></url>`
   );
 
@@ -154,7 +157,7 @@ export function sitemap(origin) {
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
     ...localized,
-    ...legal,
+    ...standalone,
     '</urlset>',
     ''
   ].join('\n');
