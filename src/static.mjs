@@ -19,11 +19,8 @@ const TOGGLE_DEFAULTS = {
   withDisallowedReplyControls: false,
   withGrokTranslatedBio: true
 };
-// This switch is declared in the bundle but absent even in the upstream InitialState.
-// twitter-openapi's placeholder.json supplies false. Prefer a live value when present.
-const FEATURE_FALLBACKS = {
-  responsive_web_made_on_x_label_enabled: false
-};
+// Missing boolean features declared by the current bundle default to false.
+// Actual values take precedence; unknown field toggles default to false.
 const safeKey = k => typeof k === 'string' && /^[a-zA-Z_][a-zA-Z0-9_]{0,199}$/.test(k) && ![
   '__proto__', 'constructor', 'prototype'
 ].includes(k);
@@ -147,37 +144,22 @@ export function extractMain(js) {
 export function resolveMain(record, flags) {
   const operations = {},
     diagnostics = [...record.diagnostics],
-    fallbackFeatures = new Set();
+    fallbackFeatures = new Set(),
+    fallbackToggles = new Set();
   for (const [op, d] of Object.entries(record.definitions)) {
     try {
       requireOK(OPS.includes(op) && queryOK(d.id) && Array.isArray(d.featureKeys) && Array.isArray(d
         .toggleKeys) && [...d.featureKeys, ...d.toggleKeys].every(safeKey), '保存された定義が不正');
-      const missingFeatures = [],
-        missingToggles = [];
-      const features = Object.fromEntries(d.featureKeys.flatMap(k => {
-        if (Object.hasOwn(flags, k) && typeof flags[k] === 'boolean') return [
-          [k, flags[k]]
-        ];
-        if (Object.hasOwn(FEATURE_FALLBACKS, k)) {
-          fallbackFeatures.add(k);
-          return [
-            [k, FEATURE_FALLBACKS[k]]
-          ];
-        }
-        missingFeatures.push(k);
-        return [];
+      const features = Object.fromEntries(d.featureKeys.map(k => {
+        if (Object.hasOwn(flags, k) && typeof flags[k] === 'boolean') return [k, flags[k]];
+        fallbackFeatures.add(k);
+        return [k, false];
       }));
-      const fieldToggles = Object.fromEntries(d.toggleKeys.flatMap(k => {
-        if (Object.hasOwn(TOGGLE_DEFAULTS, k)) return [
-          [k, TOGGLE_DEFAULTS[k]]
-        ];
-        missingToggles.push(k);
-        return [];
+      const fieldToggles = Object.fromEntries(d.toggleKeys.map(k => {
+        if (Object.hasOwn(TOGGLE_DEFAULTS, k)) return [k, TOGGLE_DEFAULTS[k]];
+        fallbackToggles.add(k);
+        return [k, false];
       }));
-      requireOK(!missingFeatures.length && !missingToggles.length, [missingFeatures.length ?
-        'Feature flagsの値を確認できません: ' + missingFeatures.join(', ') : '', missingToggles.length ?
-        '未対応Field toggles: ' + missingToggles.join(', ') : ''
-      ].filter(Boolean).join(' / '));
       operations[op] = {
         id: d.id,
         features,
@@ -187,10 +169,12 @@ export function resolveMain(record, flags) {
       diagnostics.push(op + ': ' + e.message);
     }
   }
+  if (fallbackToggles.size) console.warn('Field toggle compatibility defaults: ' + [...fallbackToggles].join(', '));
   return {
     ...record,
     diagnostics,
     fallbackFeatures: [...fallbackFeatures],
+    fallbackToggles: [...fallbackToggles],
     registry: validateRegistry({
       schema: 3,
       operations
